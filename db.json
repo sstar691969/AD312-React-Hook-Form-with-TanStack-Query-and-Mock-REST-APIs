@@ -1,0 +1,11 @@
+
+
+{
+    "profile": {
+      "id": 1,
+      "username": "JohnDoe",
+      "email": "john@example.com",
+      "bio": "Frontend Developer",
+      "notifications": true
+    }
+  }
